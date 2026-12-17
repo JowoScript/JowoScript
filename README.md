@@ -13,46 +13,6 @@
 <strong>	
 </strong>
 <strong>
-siapa jadi benalu di dunia kerja selama ini terima gaji dan tunjangan  ? sudah habiskan uang berapa negara selama ini gue tanya di luar sana tapi tidak ada hasilnya ya. Gue tidak terima gaji dan tunjangan selama ini jadi santai kerja sendiri di perusahaan sendiri PT JowoScript Technology Indonesia tidak ada gabungan perusahaan ya siapa jadi benalu gue tanya di pemerintahan dan swasta. Setiap bulan perusahaan atau pemerintah gaji dan tunjangan pegawai saja sudah berapa di luar sana. Siapa jadi benalu di dunia kerja akan terlihat terus setiap waktu di luar sana
-	<br><br>
-	Siapa habiskan uang pemerintah kalian bukan gue selama ini paham ya lapangan neraka makin luas untuk kalian karena rusaknya agama bukan dari penciptanya melainkan kuman kuman seperti kalian di luar sana berlindung di balik atas nama agama. omongan gue di pegang ya kuman kuman di luar sana
-	<br><br>
-Dari awal siapa buka lowongan kerja itu pasti pengikut setan untuk habiskan uang selama ini dengan tidak ada hasilnya 
-<br><br>
-	Orang banyak utang di luar sana apa ada jaminannya masuk surga ? Selevel nabi muhammad saja tidak bisa selamatkan orang punya utang apa lagi level kalian selevel chicken. Bunuh orang masih bisa masuk surga kalo dosanya sudah di hapus. Kalo utang paling berat
-	<br>
-	butuh tumbal nyawa suka jelek jelekin gue selama ini makin lama makin asik ya apa lagi skill coding di bawah gue jahu. Harus ada bukti fisik mayat nanti waktu pembelian. Kata siapa gue tidak tau orang nya siapa. Pengalaman anak bayi gue intelektual gue mirip pak Suharto ya bedanya umur gue masih muda
-	<br><br>
-	Introduction from Muhammad Nurcahyo Pratomo the creator new technology capabilities for commercial. Mau di beli atau tidak ngaruh ke gue karena gue kerja sendiri atau tidak nerima gaji selama ini buat produk di perusahaan sendiri tidak pakai uang orang juga, owner bisnis gue juga dan tidak gratisan mau debat kusir dan harga produk mahal itu hak gue pribadi. Siapa jadi sampah di luar sana gue tanya ya. Perusahaan siapa minus terus keuangan nya gue tanya dan siapa jadi pengangguran di luar sana gue tanya setiap tahun lulusan sekolah dan universitas itu nambah naik terus. 
-	<br><br>
-	Vendor vendor di danai pemerintah selama ini habiskan uang banyak pakai uang rakyat hasil kerjanya apa mereka berguna tidak untuk rakyat dan sekolah atau universitas di danai muridnya sekolah selama ini berguna tidak mereka khususnya pemilik yayasan sekolah atau universitas selama ini berguna tidak selama ini tanpa murid sekolah apa bisa sekolah gaji pegawai dosen dan staffnya ? tidak ya
-	<br><br>
-Orang di luar sana suka jelek jelekin gue wajib jadi mayat bukti fisik waktu pembelian produk lisensi nantinya itu salah satu syarat utamanya. Kata siapa gue tidak tau orang nya siapa
-	<br><br>
-	<img src="Screenshot_20261022-064153_1.jpg" width="100%" height="100%" />
-	<br><br>
-	Many School and University in the world wide create many chicken broken the fact before. Makin lama siapa jadi sampah di luar sana dan mau pengangguran meningkat terus gue tidak peduli ya
-	<br><br><br><br>
-	PT JowoScript Technology Indonesia
-	 - breakthrough technology, manufacturing information technology, productive technology and capabilities technology
-	<br>
-	Alamat kantor usaha
-	<br>
-	Business office address
-	<br>
-	JL Larinda Raya Barat No 10, Larangan, Kota Tangerang Banten, Indonesia.
-	<br><br>
-Aturan gue buat tetap tidak akan berubah emang harus ada mati hina hina gue di luar sana. Mau berbohong saja boleh tapi jangan pernah berbohong sama gue habis langsung.
-	<br><br>
-	Makin lama makin asik ya kata kata gue fakta di lapangan
-	<br><br>
-	Muhammad Nurcahyo Pratomo small talk fact
-	<br><br>
-	My easy talk everything 
-	<br>
-	<img src="Screenshot_20261018-114542_1.jpg" title="My easy talk everything " />
-	<br>
-	Makin lama makin asik ya siapa jadi sampah pengangguran di luar sana. Paling enak injak kepala orang suka hina hina gue selama ini. Gue pengalaman makin lama siapa jadi tai di luar sana. Gue punya data selama ini hina hina gue di luar sana masih hidup ya.
 	<br><br
 Setiap tahun lulusan universitas dan sekolah bidang teknologi informasi banyak ya belum tentu bisa dapat kerja apa lagi bersaing denga Ai juga bayar mampus. produk gue juga tidak gratis mampus siapa jadi sampah selama nya
 	<br><br>
